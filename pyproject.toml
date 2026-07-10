@@ -1,0 +1,21 @@
+[project]
+name = "click-utils"
+version = "0.1.0"
+description = "Misc utilities for Click"
+readme = "README.md"
+authors = [
+    { name = "Dominick Johnson", email = "dominick.johnson@tylertech.com" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1.8",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.1,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+]
